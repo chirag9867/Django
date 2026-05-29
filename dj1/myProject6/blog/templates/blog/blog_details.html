@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>#2 Template</title>
+    <h1>Blog Filter Page</h1>
+</head>
+<body>
+    <p><b>Title (Normal): {{post.title}}</p></b>
+    <p><b>Upper Case: {{post.title|upper}}</p></b>
+    <p><b>Lower Case: {{post.title|lower}}</p></b>
+    <p><b>Capitalisation Case: {{post.title|capfirst}}</p></b>
+    <p><b>Upper Case: {{post.created_at|date:'Y M d D'}}</p></b>
+    <p>Upper : {{post.title|safe}}</p>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+{% extends "todo/base.html" %}
+{% block content %}
+    <h2>ALL List</h2>
+    <table class = "table table-striped">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Description</th>
+                <th>Done</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for task in task %}
+            <tr>
+                <td>{{task.title}}</td>
+                <td>{{task.description|linebreaksbr}}</td>
+                <td>
+                    <form method = "POST" action="{% url "todo:taskToggle" task.pk %}" style = "display:inline;"></form>
+                    {% csrf_token %}
+                    <button></button>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock content %}

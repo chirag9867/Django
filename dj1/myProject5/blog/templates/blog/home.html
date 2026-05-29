@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>#1 Template Basic</title>
+</head>
+<body>
+    <h1>Template Basic</h1>
+    {# %single variable% #}
+    <p> Name: {{name}} </p>
+    <p> Age: {{age}} </p>
+    
+    {#% list access %#}
+    <p>List Acces: {{skill.0}}</p>
+    <p>skills: {{skill}}</p>
+    
+    {# object attribute#}
+    <p>User: {{user.name}}</p>
+    <p>Age: {{user.age}}</p>
+    
+    {# Dictionary obj#}
+    <p>Title: {{blog.title}}</p>
+    <p>Author: {{blog.author.name}}</p>
+    <p>Created At: {{blog.created_at}}</p>
+    <p>Content: {{blog.content}}</p>
+    <p>Content: {{blog.content|safe}}</p>
+
+    {#Defalut Value#}
+    <p>Default value: {{empty_value|default:"No value provided"}}</p>
+    <p>Default value: {{empty_value|default_if_none:"today"}}</p>
+</body>
+</html>
